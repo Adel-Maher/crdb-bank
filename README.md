@@ -7,7 +7,7 @@
 ## Overview
 
 `crdb-bank` is a banking transfer system built on CockroachDB v23.1, delivered
-as a Python CLI application (no UI) backed by a 2–4 node CockroachDB cluster.
+as a Python CLI application (no UI) backed by a 3–4 node CockroachDB cluster.
 
 The system must demonstrate the core distributed-database requirements of the
 course:
@@ -39,6 +39,15 @@ course:
 
 Set-up and run instructions are documented by each section in this repository
 as the corresponding component is completed.
+
+## Collaboration
+
+- Section assignments are made by the project lead.
+- Each member works in a fork of this repository and submits changes to the
+  project lead.
+- The project lead reviews submissions and either accepts them or requests
+  modifications.
+- Course submission coordination (team form) is handled by the project lead.
 
 ## Work Breakdown
 
